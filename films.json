@@ -1,0 +1,291 @@
+[
+ {
+  "slug": "night-of-the-living-dead",
+  "title": "Night of the Living Dead",
+  "year": 1968,
+  "minutes": 96,
+  "genres": [
+   "Horror"
+  ],
+  "blurb": "George A. Romero's first feature: the recently dead get up, and seven strangers barricade themselves in a Pennsylvania farmhouse. The film that gave us the modern zombie.",
+  "still": "stills/night-of-the-living-dead.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/night-of-the-living-dead.mp4",
+  "archive": "https://archive.org/details/night_of_the_living_dead_dvd"
+ },
+ {
+  "slug": "carnival-of-souls",
+  "title": "Carnival of Souls",
+  "year": 1962,
+  "minutes": 83,
+  "genres": [
+   "Horror"
+  ],
+  "blurb": "A woman walks away from a car crash that killed everyone else in it, takes a job in Utah, and is followed by a pale man. Shot for $33,000 in abandoned buildings.",
+  "still": "stills/carnival-of-souls.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/carnival-of-souls.mp4",
+  "archive": "https://archive.org/details/CarnivalofSouls"
+ },
+ {
+  "slug": "the-last-man-on-earth",
+  "title": "The Last Man on Earth",
+  "year": 1964,
+  "minutes": 86,
+  "genres": [
+   "Sci-Fi",
+   "Horror"
+  ],
+  "blurb": "Vincent Price is the only survivor of a plague, burning the bodies by day and barricading himself in at night.",
+  "still": "stills/the-last-man-on-earth.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/the-last-man-on-earth.mp4",
+  "archive": "https://archive.org/details/TheLastManOnEarth_72"
+ },
+ {
+  "slug": "house-on-haunted-hill",
+  "title": "House on Haunted Hill",
+  "year": 1959,
+  "minutes": 75,
+  "genres": [
+   "Horror"
+  ],
+  "blurb": "Vincent Price offers ten thousand dollars to anyone who lasts the night in a house with a body count. The guests start dying.",
+  "still": "stills/house-on-haunted-hill.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/house-on-haunted-hill.mp4",
+  "archive": "https://archive.org/details/house_on_haunted_hill_ipod"
+ },
+ {
+  "slug": "nosferatu",
+  "title": "Nosferatu",
+  "year": 1922,
+  "minutes": 92,
+  "genres": [
+   "Horror",
+   "Silent"
+  ],
+  "blurb": "F. W. Murnau's unlicensed Dracula. Count Orlok brings plague to a German town, and Max Schreck plays him like a rat standing upright.",
+  "still": "stills/nosferatu.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/nosferatu.mp4",
+  "archive": "https://archive.org/details/Nosferatu1922"
+ },
+ {
+  "slug": "the-cabinet-of-dr-caligari",
+  "title": "The Cabinet of Dr. Caligari",
+  "year": 1920,
+  "minutes": 74,
+  "genres": [
+   "Horror",
+   "Silent"
+  ],
+  "blurb": "A fairground hypnotist, a sleepwalker who kills on command, and sets painted to lean and twist. The film that opened German Expressionism.",
+  "still": "stills/the-cabinet-of-dr-caligari.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/the-cabinet-of-dr-caligari.mp4",
+  "archive": "https://archive.org/details/TheCabinetOfDr.Caligari1920FULLMOVIE"
+ },
+ {
+  "slug": "the-phantom-of-the-opera",
+  "title": "The Phantom of the Opera",
+  "year": 1925,
+  "minutes": 107,
+  "genres": [
+   "Horror",
+   "Silent"
+  ],
+  "blurb": "Lon Chaney under the opera house, and the unmasking that made 1925 audiences faint.",
+  "still": "stills/the-phantom-of-the-opera.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/the-phantom-of-the-opera.mp4",
+  "archive": "https://archive.org/details/ThePhantomOfTheOpera_201612"
+ },
+ {
+  "slug": "plan-9-from-outer-space",
+  "title": "Plan 9 from Outer Space",
+  "year": 1959,
+  "minutes": 78,
+  "genres": [
+   "Sci-Fi",
+   "Horror"
+  ],
+  "blurb": "Ed Wood's aliens raise the dead in a Hollywood cemetery. Famous as the worst film ever made, and still the most watchable bad one.",
+  "still": "stills/plan-9-from-outer-space.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/plan-9-from-outer-space.mp4",
+  "archive": "https://archive.org/details/plan-9-from-outer-space_202009"
+ },
+ {
+  "slug": "the-little-shop-of-horrors",
+  "title": "The Little Shop of Horrors",
+  "year": 1960,
+  "minutes": 71,
+  "genres": [
+   "Comedy",
+   "Horror"
+  ],
+  "blurb": "Roger Corman shot it in two days. A florist's assistant grows a plant that talks and eats people.",
+  "still": "stills/the-little-shop-of-horrors.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/the-little-shop-of-horrors.mp4",
+  "archive": "https://archive.org/details/TheLittleShopOfHorrors1960_765"
+ },
+ {
+  "slug": "detour",
+  "title": "Detour",
+  "year": 1945,
+  "minutes": 69,
+  "genres": [
+   "Noir"
+  ],
+  "blurb": "A piano player hitchhikes to Hollywood, inherits a dead man's car, and picks up the last passenger he wanted.",
+  "still": "stills/detour.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/detour.mp4",
+  "archive": "https://archive.org/details/detour1945HD"
+ },
+ {
+  "slug": "kansas-city-confidential",
+  "title": "Kansas City Confidential",
+  "year": 1952,
+  "minutes": 99,
+  "genres": [
+   "Noir",
+   "Crime"
+  ],
+  "blurb": "Four men in masks rob an armoured car and never see each other's faces. The fall guy they framed goes looking for them.",
+  "still": "stills/kansas-city-confidential.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/kansas-city-confidential.mp4",
+  "archive": "https://archive.org/details/kansascityconfidencial"
+ },
+ {
+  "slug": "the-hitch-hiker",
+  "title": "The Hitch-Hiker",
+  "year": 1953,
+  "minutes": 71,
+  "genres": [
+   "Noir",
+   "Thriller"
+  ],
+  "blurb": "Ida Lupino's road picture: two friends on a fishing trip pick up a man who will not let them stop driving.",
+  "still": "stills/the-hitch-hiker.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/the-hitch-hiker.mp4",
+  "archive": "https://archive.org/details/the-hitch-hiker-1953-film-noir"
+ },
+ {
+  "slug": "the-stranger",
+  "title": "The Stranger",
+  "year": 1946,
+  "minutes": 94,
+  "genres": [
+   "Noir",
+   "Thriller"
+  ],
+  "blurb": "Orson Welles as a Nazi war criminal teaching in a Connecticut school, and Edward G. Robinson as the man who follows him there.",
+  "still": "stills/the-stranger.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/the-stranger.mp4",
+  "archive": "https://archive.org/details/the-stranger-1946_202404"
+ },
+ {
+  "slug": "charade",
+  "title": "Charade",
+  "year": 1963,
+  "minutes": 113,
+  "genres": [
+   "Thriller",
+   "Comedy"
+  ],
+  "blurb": "Her husband is murdered, four men want the quarter of a million he took, and the only one offering help may be the one to worry about.",
+  "still": "stills/charade.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/charade.mp4",
+  "archive": "https://archive.org/details/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie"
+ },
+ {
+  "slug": "his-girl-friday",
+  "title": "His Girl Friday",
+  "year": 1940,
+  "minutes": 92,
+  "genres": [
+   "Comedy"
+  ],
+  "blurb": "A newspaper editor will sink to anything to keep his ex-wife from remarrying and leaving the newsroom. Dialogue delivered at the speed of a fight.",
+  "still": "stills/his-girl-friday.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/his-girl-friday.mp4",
+  "archive": "https://archive.org/details/his_girl_friday"
+ },
+ {
+  "slug": "the-general",
+  "title": "The General",
+  "year": 1926,
+  "minutes": 79,
+  "genres": [
+   "Comedy",
+   "Silent"
+  ],
+  "blurb": "Buster Keaton's engineer chases his stolen locomotive north with the girl aboard, and does every stunt himself.",
+  "still": "stills/the-general.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/the-general.mp4",
+  "archive": "https://archive.org/details/TheGeneral_201312"
+ },
+ {
+  "slug": "sherlock-jr",
+  "title": "Sherlock Jr.",
+  "year": 1924,
+  "minutes": 45,
+  "genres": [
+   "Comedy",
+   "Silent"
+  ],
+  "blurb": "A cinema projectionist falls asleep and walks into the film he is showing. The jump into the screen is real, and so is the risk he took.",
+  "still": "stills/sherlock-jr.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/sherlock-jr.mp4",
+  "archive": "https://archive.org/details/sherlockjr1924_201909"
+ },
+ {
+  "slug": "steamboat-bill-jr",
+  "title": "Steamboat Bill, Jr.",
+  "year": 1928,
+  "minutes": 69,
+  "genres": [
+   "Comedy",
+   "Silent"
+  ],
+  "blurb": "A college boy joins his father's failing riverboat, and a cyclone takes the town apart. The falling house front is one take.",
+  "still": "stills/steamboat-bill-jr.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/steamboat-bill-jr.mp4",
+  "archive": "https://archive.org/details/steamboat_bill_ipod"
+ },
+ {
+  "slug": "metropolis",
+  "title": "Metropolis",
+  "year": 1927,
+  "minutes": 150,
+  "genres": [
+   "Sci-Fi",
+   "Silent"
+  ],
+  "blurb": "Fritz Lang's city of the future: gardens and offices at the top, workers and machines below, and a woman who looks like both.",
+  "still": "stills/metropolis.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/metropolis.mp4",
+  "archive": "https://archive.org/details/metropolis-1927_202511"
+ },
+ {
+  "slug": "battleship-potemkin",
+  "title": "Battleship Potemkin",
+  "year": 1925,
+  "minutes": 73,
+  "genres": [
+   "Drama",
+   "Silent"
+  ],
+  "blurb": "Sailors revolt over rotten meat and the town comes out to them. The Odessa Steps sequence is where film editing was invented.",
+  "still": "stills/battleship-potemkin.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/battleship-potemkin.mp4",
+  "archive": "https://archive.org/details/PhantasmagoriaTheater-BattleshipPotemkin1925396"
+ },
+ {
+  "slug": "a-trip-to-the-moon",
+  "title": "A Trip to the Moon",
+  "year": 1902,
+  "minutes": 13,
+  "genres": [
+   "Fantasy",
+   "Silent"
+  ],
+  "blurb": "Melies fires a capsule into the moon's eye. Thirteen minutes that made cinema a spectacle.",
+  "still": "stills/a-trip-to-the-moon.jpg",
+  "video": "https://github.com/MohamedTarekOsman/openreel-media/releases/download/v1/a-trip-to-the-moon.mp4",
+  "archive": "https://archive.org/details/ATripToTheMoonGeorgeMelies"
+ }
+]
