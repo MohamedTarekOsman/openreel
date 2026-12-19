@@ -10,7 +10,9 @@
   "blurb": "George A. Romero's first feature: the recently dead get up, and seven strangers barricade themselves in a Pennsylvania farmhouse. The film that gave us the modern zombie.",
   "still": "stills/night-of-the-living-dead.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/night-of-the-living-dead.mp4",
-  "archive": "https://archive.org/details/night_of_the_living_dead_dvd"
+  "archive": "https://archive.org/details/night_of_the_living_dead_dvd",
+  "source": "file",
+  "subs": "subs/night-of-the-living-dead.vtt"
  },
  {
   "slug": "carnival-of-souls",
@@ -23,7 +25,9 @@
   "blurb": "A woman walks away from a car crash that killed everyone else in it, takes a job in Utah, and is followed by a pale man. Shot for $33,000 in abandoned buildings.",
   "still": "stills/carnival-of-souls.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/carnival-of-souls.mp4",
-  "archive": "https://archive.org/details/CarnivalofSouls"
+  "archive": "https://archive.org/details/CarnivalofSouls",
+  "source": "file",
+  "subs": "subs/carnival-of-souls.vtt"
  },
  {
   "slug": "the-last-man-on-earth",
@@ -37,7 +41,8 @@
   "blurb": "Vincent Price is the only survivor of a plague, burning the bodies by day and barricading himself in at night.",
   "still": "stills/the-last-man-on-earth.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-last-man-on-earth.mp4",
-  "archive": "https://archive.org/details/TheLastManOnEarth_72"
+  "archive": "https://archive.org/details/TheLastManOnEarth_72",
+  "source": "file"
  },
  {
   "slug": "house-on-haunted-hill",
@@ -50,7 +55,9 @@
   "blurb": "Vincent Price offers ten thousand dollars to anyone who lasts the night in a house with a body count. The guests start dying.",
   "still": "stills/house-on-haunted-hill.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/house-on-haunted-hill.mp4",
-  "archive": "https://archive.org/details/house_on_haunted_hill_ipod"
+  "archive": "https://archive.org/details/house_on_haunted_hill_ipod",
+  "source": "file",
+  "subs": "subs/house-on-haunted-hill.vtt"
  },
  {
   "slug": "nosferatu",
@@ -64,7 +71,8 @@
   "blurb": "F. W. Murnau's unlicensed Dracula. Count Orlok brings plague to a German town, and Max Schreck plays him like a rat standing upright.",
   "still": "stills/nosferatu.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/nosferatu.mp4",
-  "archive": "https://archive.org/details/Nosferatu1922"
+  "archive": "https://archive.org/details/Nosferatu1922",
+  "source": "file"
  },
  {
   "slug": "the-cabinet-of-dr-caligari",
@@ -78,7 +86,8 @@
   "blurb": "A fairground hypnotist, a sleepwalker who kills on command, and sets painted to lean and twist. The film that opened German Expressionism.",
   "still": "stills/the-cabinet-of-dr-caligari.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-cabinet-of-dr-caligari.mp4",
-  "archive": "https://archive.org/details/TheCabinetOfDr.Caligari1920FULLMOVIE"
+  "archive": "https://archive.org/details/TheCabinetOfDr.Caligari1920FULLMOVIE",
+  "source": "file"
  },
  {
   "slug": "the-phantom-of-the-opera",
@@ -92,7 +101,8 @@
   "blurb": "Lon Chaney under the opera house, and the unmasking that made 1925 audiences faint.",
   "still": "stills/the-phantom-of-the-opera.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-phantom-of-the-opera.mp4",
-  "archive": "https://archive.org/details/ThePhantomOfTheOpera_201612"
+  "archive": "https://archive.org/details/ThePhantomOfTheOpera_201612",
+  "source": "file"
  },
  {
   "slug": "plan-9-from-outer-space",
@@ -106,7 +116,8 @@
   "blurb": "Ed Wood's aliens raise the dead in a Hollywood cemetery. Famous as the worst film ever made, and still the most watchable bad one.",
   "still": "stills/plan-9-from-outer-space.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/plan-9-from-outer-space.mp4",
-  "archive": "https://archive.org/details/plan-9-from-outer-space_202009"
+  "archive": "https://archive.org/details/plan-9-from-outer-space_202009",
+  "source": "file"
  },
  {
   "slug": "the-little-shop-of-horrors",
@@ -120,7 +131,8 @@
   "blurb": "Roger Corman shot it in two days. A florist's assistant grows a plant that talks and eats people.",
   "still": "stills/the-little-shop-of-horrors.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-little-shop-of-horrors.mp4",
-  "archive": "https://archive.org/details/TheLittleShopOfHorrors1960_765"
+  "archive": "https://archive.org/details/TheLittleShopOfHorrors1960_765",
+  "source": "file"
  },
  {
   "slug": "detour",
@@ -133,7 +145,8 @@
   "blurb": "A piano player hitchhikes to Hollywood, inherits a dead man's car, and picks up the last passenger he wanted.",
   "still": "stills/detour.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/detour.mp4",
-  "archive": "https://archive.org/details/detour1945HD"
+  "archive": "https://archive.org/details/detour1945HD",
+  "source": "file"
  },
  {
   "slug": "kansas-city-confidential",
@@ -147,7 +160,9 @@
   "blurb": "Four men in masks rob an armoured car and never see each other's faces. The fall guy they framed goes looking for them.",
   "still": "stills/kansas-city-confidential.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/kansas-city-confidential.mp4",
-  "archive": "https://archive.org/details/kansascityconfidencial"
+  "archive": "https://archive.org/details/kansascityconfidencial",
+  "source": "file",
+  "subs": "subs/kansas-city-confidential.vtt"
  },
  {
   "slug": "the-hitch-hiker",
@@ -161,7 +176,8 @@
   "blurb": "Ida Lupino's road picture: two friends on a fishing trip pick up a man who will not let them stop driving.",
   "still": "stills/the-hitch-hiker.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-hitch-hiker.mp4",
-  "archive": "https://archive.org/details/the-hitch-hiker-1953-film-noir"
+  "archive": "https://archive.org/details/the-hitch-hiker-1953-film-noir",
+  "source": "file"
  },
  {
   "slug": "the-stranger",
@@ -175,7 +191,9 @@
   "blurb": "Orson Welles as a Nazi war criminal teaching in a Connecticut school, and Edward G. Robinson as the man who follows him there.",
   "still": "stills/the-stranger.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-stranger.mp4",
-  "archive": "https://archive.org/details/the-stranger-1946_202404"
+  "archive": "https://archive.org/details/the-stranger-1946_202404",
+  "source": "file",
+  "subs": "subs/the-stranger.vtt"
  },
  {
   "slug": "charade",
@@ -189,7 +207,8 @@
   "blurb": "Her husband is murdered, four men want the quarter of a million he took, and the only one offering help may be the one to worry about.",
   "still": "stills/charade.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/charade.mp4",
-  "archive": "https://archive.org/details/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie"
+  "archive": "https://archive.org/details/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie",
+  "source": "file"
  },
  {
   "slug": "his-girl-friday",
@@ -202,7 +221,9 @@
   "blurb": "A newspaper editor will sink to anything to keep his ex-wife from remarrying and leaving the newsroom. Dialogue delivered at the speed of a fight.",
   "still": "stills/his-girl-friday.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/his-girl-friday.mp4",
-  "archive": "https://archive.org/details/his_girl_friday"
+  "archive": "https://archive.org/details/his_girl_friday",
+  "source": "file",
+  "subs": "subs/his-girl-friday.vtt"
  },
  {
   "slug": "the-general",
@@ -216,7 +237,8 @@
   "blurb": "Buster Keaton's engineer chases his stolen locomotive north with the girl aboard, and does every stunt himself.",
   "still": "stills/the-general.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-general.mp4",
-  "archive": "https://archive.org/details/TheGeneral_201312"
+  "archive": "https://archive.org/details/TheGeneral_201312",
+  "source": "file"
  },
  {
   "slug": "sherlock-jr",
@@ -230,7 +252,8 @@
   "blurb": "A cinema projectionist falls asleep and walks into the film he is showing. The jump into the screen is real, and so is the risk he took.",
   "still": "stills/sherlock-jr.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/sherlock-jr.mp4",
-  "archive": "https://archive.org/details/sherlockjr1924_201909"
+  "archive": "https://archive.org/details/sherlockjr1924_201909",
+  "source": "file"
  },
  {
   "slug": "steamboat-bill-jr",
@@ -244,7 +267,8 @@
   "blurb": "A college boy joins his father's failing riverboat, and a cyclone takes the town apart. The falling house front is one take.",
   "still": "stills/steamboat-bill-jr.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/steamboat-bill-jr.mp4",
-  "archive": "https://archive.org/details/steamboat_bill_ipod"
+  "archive": "https://archive.org/details/steamboat_bill_ipod",
+  "source": "file"
  },
  {
   "slug": "metropolis",
@@ -258,7 +282,8 @@
   "blurb": "Fritz Lang's city of the future: gardens and offices at the top, workers and machines below, and a woman who looks like both.",
   "still": "stills/metropolis.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/metropolis.mp4",
-  "archive": "https://archive.org/details/metropolis-1927_202511"
+  "archive": "https://archive.org/details/metropolis-1927_202511",
+  "source": "file"
  },
  {
   "slug": "battleship-potemkin",
@@ -272,7 +297,9 @@
   "blurb": "Sailors revolt over rotten meat and the town comes out to them. The Odessa Steps sequence is where film editing was invented.",
   "still": "stills/battleship-potemkin.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/battleship-potemkin.mp4",
-  "archive": "https://archive.org/details/PhantasmagoriaTheater-BattleshipPotemkin1925396"
+  "archive": "https://archive.org/details/PhantasmagoriaTheater-BattleshipPotemkin1925396",
+  "source": "file",
+  "subs": "subs/battleship-potemkin.vtt"
  },
  {
   "slug": "a-trip-to-the-moon",
@@ -286,6 +313,21 @@
   "blurb": "Melies fires a capsule into the moon's eye. Thirteen minutes that made cinema a spectacle.",
   "still": "stills/a-trip-to-the-moon.jpg",
   "video": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/a-trip-to-the-moon.mp4",
-  "archive": "https://archive.org/details/ATripToTheMoonGeorgeMelies"
+  "archive": "https://archive.org/details/ATripToTheMoonGeorgeMelies",
+  "source": "file"
+ },
+ {
+  "slug": "node-js-full-course",
+  "title": "Node JS Full Course 2026 | Complete Backend Development Course | 17 Hours",
+  "year": 2026,
+  "minutes": 1020,
+  "genres": [
+   "Course"
+  ],
+  "blurb": "Sangam Mukherjee's full backend course: Node.js from the ground up, 17 hours, streamed from YouTube.",
+  "still": "https://i.ytimg.com/vi/XdH3gpcwnoA/hqdefault.jpg",
+  "video": "https://www.youtube-nocookie.com/embed/XdH3gpcwnoA?autoplay=1&rel=0",
+  "source": "youtube",
+  "archive": "https://youtu.be/XdH3gpcwnoA"
  }
 ]

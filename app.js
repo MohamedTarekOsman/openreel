@@ -12,6 +12,16 @@
   var pBlurb = document.getElementById('p-blurb');
   var pArchive = document.getElementById('p-archive');
   var closeBtn = document.getElementById('close');
+  var playerTop = document.querySelector('.player-top');
+
+  var ccBtn = document.createElement('button');
+  ccBtn.className = 'cc';
+  ccBtn.type = 'button';
+  ccBtn.textContent = 'CC';
+  ccBtn.title = 'Subtitles on/off';
+  ccBtn.setAttribute('aria-pressed', 'false');
+  ccBtn.hidden = true;
+  if (closeBtn && closeBtn.parentNode) closeBtn.parentNode.insertBefore(ccBtn, closeBtn);
 
   var films = [];
   var bySlug = {};
@@ -89,22 +99,54 @@
     pArchive.href = f.archive;
     wrap.hidden = false;
     document.body.style.overflow = 'hidden';
-    setStatus('Loading the film\u2026');
-    video.poster = f.still;
-    video.src = f.video;
-    video.load();
-    var p = video.play();
-    if (p && p.catch) { p.catch(function () { /* autoplay blocked: controls are right there */ }); }
+    clearMedia();
+    pArchive.textContent = f.source === 'youtube' ? 'Open this video on YouTube' : 'Open this film on the Internet Archive';
+    if (f.subs) {
+      var tr = document.createElement('track');
+      tr.kind = 'subtitles'; tr.label = 'English'; tr.srclang = 'en'; tr.src = f.subs;
+      video.appendChild(tr);
+      ccBtn.hidden = false;
+    }
+    if (f.source === 'youtube') {
+      video.style.display = 'none';
+      setStatus('');
+      var ifr = document.createElement('iframe');
+      ifr.id = 'ytframe';
+      ifr.className = 'ytframe';
+      ifr.src = f.video;
+      ifr.title = f.title;
+      ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      ifr.setAttribute('allowfullscreen', '');
+      playerTop.appendChild(ifr);
+    } else {
+      setStatus('Loading the film\u2026');
+      video.poster = f.still;
+      video.src = f.video;
+      video.load();
+      var p = video.play();
+      if (p && p.catch) { p.catch(function () { /* autoplay blocked: controls are right there */ }); }
+    }
     if (!fromHash) { history.replaceState(null, '', '#/f/' + slug); }
     try { closeBtn.focus({ preventScroll: true }); } catch (e) { closeBtn.focus(); }
+  }
+
+  function clearMedia() {
+    var yt = document.getElementById('ytframe');
+    if (yt) yt.parentNode.removeChild(yt);
+    video.style.display = '';
+    ccBtn.hidden = true;
+    ccBtn.classList.remove('on');
+    ccBtn.setAttribute('aria-pressed', 'false');
+    Array.prototype.slice.call(video.querySelectorAll('track')).forEach(function (t) { t.parentNode.removeChild(t); });
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
   }
 
   function close() {
     wrap.hidden = true;
     document.body.style.overflow = '';
-    video.pause();
-    video.removeAttribute('src');
-    video.load();
+    clearMedia();
     current = null;
     if (location.hash.indexOf('#/f/') === 0) { history.replaceState(null, '', location.pathname + location.search); }
   }
@@ -114,6 +156,15 @@
   video.addEventListener('error', function () {
     if (!current) return;
     setStatus('This film would not load here. It may be a slow connection, or the file may be down. <a href="' + current.archive + '" target="_blank" rel="noopener">Open it on the Internet Archive instead</a>.');
+  });
+
+  ccBtn.addEventListener('click', function () {
+    var t = video.textTracks && video.textTracks[0];
+    if (!t) return;
+    var on = t.mode !== 'showing';
+    t.mode = on ? 'showing' : 'hidden';
+    ccBtn.classList.toggle('on', on);
+    ccBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
   });
 
   closeBtn.addEventListener('click', close);

@@ -82,6 +82,11 @@ footer p{max-width:1180px;margin:0 auto;padding:20px}
 .player-head h2{margin:0;font-size:19px;letter-spacing:-.01em}
 .close{margin-left:auto;background:transparent;border:1px solid var(--line);color:#c9c9d2;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:13px;line-height:1;flex:none}
 .close:hover{background:#1b1b22;color:#fff}
+.cc{margin-left:auto;background:transparent;border:1px solid var(--line);color:#c9c9d2;height:34px;padding:0 10px;border-radius:17px;cursor:pointer;font-size:11px;letter-spacing:.08em;flex:none}
+.cc:hover{background:#1b1b22;color:#fff}
+.cc.on{background:#f0c05a;border-color:#f0c05a;color:#14140f;font-weight:600}
+.cc+.close{margin-left:8px}
+.ytframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}
 .p-meta{margin:6px 0 10px;color:var(--muted);font-size:12.5px}
 .p-blurb{margin:0 0 12px;color:#d3d3da;font-size:14px;line-height:1.55;max-width:70ch}
 .p-links{margin:0;font-size:12.5px}
