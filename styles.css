@@ -86,7 +86,12 @@ footer p{max-width:1180px;margin:0 auto;padding:20px}
 .cc:hover{background:#1b1b22;color:#fff}
 .cc.on{background:#f0c05a;border-color:#f0c05a;color:#14140f;font-weight:600}
 .cc+.close{margin-left:8px}
-.ytframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}
+.ytframe{display:block;width:100%;aspect-ratio:16/9;min-height:200px;border:0;background:#000}
+.ytcover{display:block;width:100%;aspect-ratio:16/9;min-height:200px;border:0;padding:0;cursor:pointer;background:#000 center/cover no-repeat;position:relative}
+.ytcover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.45))}
+.ytplay{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:12px;background:#ff0000;z-index:2;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.ytplay::before{content:"";position:absolute;left:26px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}
+.ytnote{position:absolute;left:0;right:0;bottom:10px;text-align:center;color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase;z-index:2;text-shadow:0 1px 6px rgba(0,0,0,.7)}
 .p-meta{margin:6px 0 10px;color:var(--muted);font-size:12.5px}
 .p-blurb{margin:0 0 12px;color:#d3d3da;font-size:14px;line-height:1.55;max-width:70ch}
 .p-links{margin:0;font-size:12.5px}

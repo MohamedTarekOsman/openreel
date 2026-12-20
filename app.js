@@ -110,14 +110,15 @@
     if (f.source === 'youtube') {
       video.style.display = 'none';
       setStatus('');
-      var ifr = document.createElement('iframe');
-      ifr.id = 'ytframe';
-      ifr.className = 'ytframe';
-      ifr.src = f.video;
-      ifr.title = f.title;
-      ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-      ifr.setAttribute('allowfullscreen', '');
-      playerTop.appendChild(ifr);
+      var cover = document.createElement('button');
+      cover.type = 'button';
+      cover.id = 'ytcover';
+      cover.className = 'ytcover';
+      cover.style.backgroundImage = 'url("' + f.still + '")';
+      cover.setAttribute('aria-label', 'Play ' + f.title);
+      cover.innerHTML = '<span class="ytplay" aria-hidden="true"></span><span class="ytnote">Play on YouTube</span>';
+      cover.addEventListener('click', function () { playYouTube(f, cover); });
+      playerTop.appendChild(cover);
     } else {
       setStatus('Loading the film\u2026');
       video.poster = f.still;
@@ -130,9 +131,31 @@
     try { closeBtn.focus({ preventScroll: true }); } catch (e) { closeBtn.focus(); }
   }
 
+  function playYouTube(f, cover) {
+    setStatus('Loading the video from YouTube\u2026');
+    var ifr = document.createElement('iframe');
+    ifr.id = 'ytframe';
+    ifr.className = 'ytframe';
+    ifr.src = f.video;
+    ifr.title = f.title;
+    ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    ifr.setAttribute('allowfullscreen', '');
+    ifr.addEventListener('load', function () { setStatus(''); });
+    playerTop.appendChild(ifr);
+    if (cover && cover.parentNode) cover.parentNode.removeChild(cover);
+    setTimeout(function () {
+      var yt = document.getElementById('ytframe');
+      if (yt && !statusEl.hidden) {
+        setStatus('YouTube is taking too long here. <a href="' + f.archive + '" target="_blank" rel="noopener">Open the video on YouTube</a>.');
+      }
+    }, 8000);
+  }
+
   function clearMedia() {
     var yt = document.getElementById('ytframe');
     if (yt) yt.parentNode.removeChild(yt);
+    var cv = document.getElementById('ytcover');
+    if (cv) cv.parentNode.removeChild(cv);
     video.style.display = '';
     ccBtn.hidden = true;
     ccBtn.classList.remove('on');

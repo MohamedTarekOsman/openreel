@@ -326,7 +326,7 @@
   ],
   "blurb": "Sangam Mukherjee's full backend course: Node.js from the ground up, 17 hours, streamed from YouTube.",
   "still": "https://i.ytimg.com/vi/XdH3gpcwnoA/hqdefault.jpg",
-  "video": "https://www.youtube-nocookie.com/embed/XdH3gpcwnoA?autoplay=1&rel=0",
+  "video": "https://www.youtube-nocookie.com/embed/XdH3gpcwnoA?autoplay=1&playsinline=1&rel=0",
   "source": "youtube",
   "archive": "https://youtu.be/XdH3gpcwnoA"
  }
