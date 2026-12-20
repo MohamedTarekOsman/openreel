@@ -1,0 +1,462 @@
+{
+ "generated": "2026-12-20",
+ "films": [
+  {
+   "slug": "night-of-the-living-dead",
+   "title": "Night of the Living Dead",
+   "year": 1968,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/night-of-the-living-dead.mp4",
+   "file": "night-of-the-living-dead.mp4",
+   "bytes": 596399542,
+   "sha256": "c8fbc299e2bd31d786dc9c3825f6fec4699cdb3d01083d8265d2af3c210a3c90",
+   "source": {
+    "item": "night_of_the_living_dead_dvd",
+    "item_url": "https://archive.org/details/night_of_the_living_dead_dvd",
+    "file": "Night.mp4",
+    "file_url": "https://archive.org/download/night_of_the_living_dead_dvd/Night.mp4",
+    "original_bytes": 596399542,
+    "format": "h.264",
+    "resolution": "640x480"
+   },
+   "modified": "none",
+   "subtitle": {
+    "hosted": "subs/night-of-the-living-dead.vtt",
+    "source_file": "Night.asr.srt",
+    "source_url": "https://archive.org/download/night_of_the_living_dead_dvd/Night.asr.srt"
+   }
+  },
+  {
+   "slug": "carnival-of-souls",
+   "title": "Carnival of Souls",
+   "year": 1962,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/carnival-of-souls.mp4",
+   "file": "carnival-of-souls.mp4",
+   "bytes": 518506661,
+   "sha256": "b6f585159cc049196789f35d08f08750096090228373268a14e0925b68c1e380",
+   "source": {
+    "item": "CarnivalofSouls",
+    "item_url": "https://archive.org/details/CarnivalofSouls",
+    "file": "CarnivalOfSouls.mp4",
+    "file_url": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4",
+    "original_bytes": 518506661,
+    "format": "h.264",
+    "resolution": "640x480"
+   },
+   "modified": "none",
+   "subtitle": {
+    "hosted": "subs/carnival-of-souls.vtt",
+    "source_file": "CarnivalOfSouls.asr.srt",
+    "source_url": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.asr.srt"
+   }
+  },
+  {
+   "slug": "the-last-man-on-earth",
+   "title": "The Last Man on Earth",
+   "year": 1964,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-last-man-on-earth.mp4",
+   "file": "the-last-man-on-earth.mp4",
+   "bytes": 539564121,
+   "sha256": "df04ae72d2ce344ce7122419eab2a00ff022d3213448b7f3bb423518744b6e55",
+   "source": {
+    "item": "TheLastManOnEarth_72",
+    "item_url": "https://archive.org/details/TheLastManOnEarth_72",
+    "file": "the_last_man_on_earth.mp4",
+    "file_url": "https://archive.org/download/TheLastManOnEarth_72/the_last_man_on_earth.mp4",
+    "original_bytes": 539564121,
+    "format": "h.264",
+    "resolution": "678x480"
+   },
+   "modified": "none",
+   "subtitle": null
+  },
+  {
+   "slug": "house-on-haunted-hill",
+   "title": "House on Haunted Hill",
+   "year": 1959,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/house-on-haunted-hill.mp4",
+   "file": "house-on-haunted-hill.mp4",
+   "bytes": 843645455,
+   "sha256": "390a3ad9098b482156a8f12afbba8f0fec6ac6db9bc866529e4401266402a063",
+   "source": {
+    "item": "house_on_haunted_hill_ipod",
+    "item_url": "https://archive.org/details/house_on_haunted_hill_ipod",
+    "file": "house_on_haunted_hill.mp4",
+    "file_url": "https://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill.mp4",
+    "original_bytes": 843645455,
+    "format": "MPEG4",
+    "resolution": "640x480"
+   },
+   "modified": "none",
+   "subtitle": {
+    "hosted": "subs/house-on-haunted-hill.vtt",
+    "source_file": "house_on_haunted_hill.asr.srt",
+    "source_url": "https://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill.asr.srt"
+   }
+  },
+  {
+   "slug": "nosferatu",
+   "title": "Nosferatu",
+   "year": 1922,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/nosferatu.mp4",
+   "file": "nosferatu.mp4",
+   "bytes": 574390206,
+   "sha256": "f069ab3bcd01e22cb1654a11314c0de368f0342a477b9260a595952baf6b5be7",
+   "source": {
+    "item": "Nosferatu1922",
+    "item_url": "https://archive.org/details/Nosferatu1922",
+    "file": "Nosferatu.mp4",
+    "file_url": "https://archive.org/download/Nosferatu1922/Nosferatu.mp4",
+    "original_bytes": 574390206,
+    "format": "h.264",
+    "resolution": "640x480"
+   },
+   "modified": "none",
+   "subtitle": null
+  },
+  {
+   "slug": "the-cabinet-of-dr-caligari",
+   "title": "The Cabinet of Dr. Caligari",
+   "year": 1920,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-cabinet-of-dr-caligari.mp4",
+   "file": "the-cabinet-of-dr-caligari.mp4",
+   "bytes": 338924935,
+   "sha256": "4acca6be2bcba8b2e59b5b11e3e5033af7cdec511a0fdb7492f284a6619dc95d",
+   "source": {
+    "item": "TheCabinetOfDr.Caligari1920FULLMOVIE",
+    "item_url": "https://archive.org/details/TheCabinetOfDr.Caligari1920FULLMOVIE",
+    "file": "The Cabinet of Dr. Caligari (1920) FULL MOVIE.mp4",
+    "file_url": "https://archive.org/download/TheCabinetOfDr.Caligari1920FULLMOVIE/The%20Cabinet%20of%20Dr.%20Caligari%20%281920%29%20FULL%20MOVIE.mp4",
+    "original_bytes": 338923562,
+    "format": "MPEG4",
+    "resolution": "628x480"
+   },
+   "modified": "re-muxed with -c copy -movflags +faststart (no re-encode, same audio/video streams)",
+   "subtitle": null
+  },
+  {
+   "slug": "the-phantom-of-the-opera",
+   "title": "The Phantom of the Opera",
+   "year": 1925,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-phantom-of-the-opera.mp4",
+   "file": "the-phantom-of-the-opera.mp4",
+   "bytes": 601319945,
+   "sha256": "1b972b16a8c68eeb9d2277f170294222f31e3d0d358c73d5cbefdf16ef32aed8",
+   "source": {
+    "item": "PhantomOfTheOperaSmall",
+    "item_url": "https://archive.org/details/PhantomOfTheOperaSmall",
+    "file": "Phantom of the Opera Small.mp4",
+    "file_url": "https://archive.org/download/PhantomOfTheOperaSmall/Phantom%20of%20the%20Opera%20Small.mp4",
+    "original_bytes": 601319945,
+    "format": "h.264",
+    "resolution": "640x360"
+   },
+   "modified": "none",
+   "subtitle": null
+  },
+  {
+   "slug": "plan-9-from-outer-space",
+   "title": "Plan 9 from Outer Space",
+   "year": 1959,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/plan-9-from-outer-space.mp4",
+   "file": "plan-9-from-outer-space.mp4",
+   "bytes": 773495003,
+   "sha256": "1a0aefd6124a068bde6cba009c7691277e62dec32e1ad2ec34b88bf4593544da",
+   "source": {
+    "item": "plan-9-from-outer-space_202009",
+    "item_url": "https://archive.org/details/plan-9-from-outer-space_202009",
+    "file": "Plan 9 from Outer Space.mp4",
+    "file_url": "https://archive.org/download/plan-9-from-outer-space_202009/Plan%209%20from%20Outer%20Space.mp4",
+    "original_bytes": 773495003,
+    "format": "MPEG4",
+    "resolution": "1280x720"
+   },
+   "modified": "none",
+   "subtitle": null
+  },
+  {
+   "slug": "the-little-shop-of-horrors",
+   "title": "The Little Shop of Horrors",
+   "year": 1960,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-little-shop-of-horrors.mp4",
+   "file": "the-little-shop-of-horrors.mp4",
+   "bytes": 421113798,
+   "sha256": "a11ffd6463d6c1f41930daf67cb45a68c56f252ec24aa78a7fb18993ebaa88cd",
+   "source": {
+    "item": "TheLittleShopOfHorrors1960_765",
+    "item_url": "https://archive.org/details/TheLittleShopOfHorrors1960_765",
+    "file": "TheLittleShopOfHorrors1960.mp4",
+    "file_url": "https://archive.org/download/TheLittleShopOfHorrors1960_765/TheLittleShopOfHorrors1960.mp4",
+    "original_bytes": 421113798,
+    "format": "h.264",
+    "resolution": "640x480"
+   },
+   "modified": "none",
+   "subtitle": null
+  },
+  {
+   "slug": "detour",
+   "title": "Detour",
+   "year": 1945,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/detour.mp4",
+   "file": "detour.mp4",
+   "bytes": 1163075515,
+   "sha256": "729884165111e791823c1dc0d3ba6ac4aecd7124f94ffe05f911de94f4c143fa",
+   "source": {
+    "item": "detour1945HD",
+    "item_url": "https://archive.org/details/detour1945HD",
+    "file": "Detour.1945.1080p.BluRay.x264-[YTS.AM].mp4",
+    "file_url": "https://archive.org/download/detour1945HD/Detour.1945.1080p.BluRay.x264-%5BYTS.AM%5D.mp4",
+    "original_bytes": 1163075515,
+    "format": "MPEG4",
+    "resolution": "1472x1072"
+   },
+   "modified": "none",
+   "subtitle": null
+  },
+  {
+   "slug": "kansas-city-confidential",
+   "title": "Kansas City Confidential",
+   "year": 1952,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/kansas-city-confidential.mp4",
+   "file": "kansas-city-confidential.mp4",
+   "bytes": 615919464,
+   "sha256": "699f652d4218b08ea190c787f25b519dbb6c77ee6639f75828e10213b758346b",
+   "source": {
+    "item": "kansascityconfidencial",
+    "item_url": "https://archive.org/details/kansascityconfidencial",
+    "file": "kansascityconfidencial.mp4",
+    "file_url": "https://archive.org/download/kansascityconfidencial/kansascityconfidencial.mp4",
+    "original_bytes": 615919464,
+    "format": "h.264",
+    "resolution": "640x480"
+   },
+   "modified": "none",
+   "subtitle": {
+    "hosted": "subs/kansas-city-confidential.vtt",
+    "source_file": "kansascityconfidencial.asr.srt",
+    "source_url": "https://archive.org/download/kansascityconfidencial/kansascityconfidencial.asr.srt"
+   }
+  },
+  {
+   "slug": "the-hitch-hiker",
+   "title": "The Hitch-Hiker",
+   "year": 1953,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-hitch-hiker.mp4",
+   "file": "the-hitch-hiker.mp4",
+   "bytes": 322599211,
+   "sha256": "b4456e1e99ee717b42731d5b6869d7ed9299679372733edc19eddfe7c645fe68",
+   "source": {
+    "item": "the-hitch-hiker-1953-film-noir",
+    "item_url": "https://archive.org/details/the-hitch-hiker-1953-film-noir",
+    "file": "The Hitch-Hiker (1953) [Film Noir].mp4",
+    "file_url": "https://archive.org/download/the-hitch-hiker-1953-film-noir/The%20Hitch-Hiker%20%281953%29%20%5BFilm%20Noir%5D.mp4",
+    "original_bytes": 322629668,
+    "format": "MPEG4",
+    "resolution": "640x480"
+   },
+   "modified": "re-muxed with -c copy -movflags +faststart (no re-encode, same audio/video streams)",
+   "subtitle": null
+  },
+  {
+   "slug": "the-stranger",
+   "title": "The Stranger",
+   "year": 1946,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-stranger.mp4",
+   "file": "the-stranger.mp4",
+   "bytes": 1594233987,
+   "sha256": "b010b288a165aea08e2cdc0bc0a6f6219d1c5068bfe1f46434446cf7bbf3fc74",
+   "source": {
+    "item": "the-stranger-1946_202404",
+    "item_url": "https://archive.org/details/the-stranger-1946_202404",
+    "file": "The Stranger 1946.mp4",
+    "file_url": "https://archive.org/download/the-stranger-1946_202404/The%20Stranger%201946.mp4",
+    "original_bytes": 1594233987,
+    "format": "MPEG4",
+    "resolution": "1472x1072"
+   },
+   "modified": "none",
+   "subtitle": {
+    "hosted": "subs/the-stranger.vtt",
+    "source_file": "the.stranger.1946.1080p.BluRay.X264-[whiteshoes].srt",
+    "source_url": "https://archive.org/download/the-stranger-1946_202404/the.stranger.1946.1080p.BluRay.X264-%5Bwhiteshoes%5D.srt"
+   }
+  },
+  {
+   "slug": "charade",
+   "title": "Charade",
+   "year": 1963,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/charade.mp4",
+   "file": "charade.mp4",
+   "bytes": 424901742,
+   "sha256": "90299e7f2a96f4f2388a85ae0b93ad69cbfe6bb817edceffbbc276883e786f17",
+   "source": {
+    "item": "charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie",
+    "item_url": "https://archive.org/details/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie",
+    "file": "Charade_READY.mp4",
+    "file_url": "https://archive.org/download/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie/Charade_READY.mp4",
+    "original_bytes": 424901742,
+    "format": "MPEG4",
+    "resolution": "1280x720"
+   },
+   "modified": "none",
+   "subtitle": null
+  },
+  {
+   "slug": "his-girl-friday",
+   "title": "His Girl Friday",
+   "year": 1940,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/his-girl-friday.mp4",
+   "file": "his-girl-friday.mp4",
+   "bytes": 575274912,
+   "sha256": "1da7a6a00285d8a0c0942acda655c5b1287a200106759b6ae786479dcd8b57f3",
+   "source": {
+    "item": "his_girl_friday",
+    "item_url": "https://archive.org/details/his_girl_friday",
+    "file": "his_girl_friday.mp4",
+    "file_url": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4",
+    "original_bytes": 575274912,
+    "format": "h.264",
+    "resolution": "640x480"
+   },
+   "modified": "none",
+   "subtitle": {
+    "hosted": "subs/his-girl-friday.vtt",
+    "source_file": "his_girl_friday.asr.srt",
+    "source_url": "https://archive.org/download/his_girl_friday/his_girl_friday.asr.srt"
+   }
+  },
+  {
+   "slug": "the-general",
+   "title": "The General",
+   "year": 1926,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/the-general.mp4",
+   "file": "the-general.mp4",
+   "bytes": 708672423,
+   "sha256": "630d6ca0235c4fd50731ec58a8c2fd479414d16bd22765a729c6d0f5c1da6742",
+   "source": {
+    "item": "TheGeneral_201312",
+    "item_url": "https://archive.org/details/TheGeneral_201312",
+    "file": "The-General-v2.mp4",
+    "file_url": "https://archive.org/download/TheGeneral_201312/The-General-v2.mp4",
+    "original_bytes": 708672423,
+    "format": "MPEG4",
+    "resolution": "640x480"
+   },
+   "modified": "none",
+   "subtitle": null
+  },
+  {
+   "slug": "sherlock-jr",
+   "title": "Sherlock Jr.",
+   "year": 1924,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/sherlock-jr.mp4",
+   "file": "sherlock-jr.mp4",
+   "bytes": 354283591,
+   "sha256": "b69240b97336d5de58297a15b6533d471664f00b84f7cfaeb91c86fae8d01464",
+   "source": {
+    "item": "sherlockjr1924_201909",
+    "item_url": "https://archive.org/details/sherlockjr1924_201909",
+    "file": "Sherlock Jr. - Buster Keaton (1924) HD [720p].mp4",
+    "file_url": "https://archive.org/download/sherlockjr1924_201909/Sherlock%20Jr.%20-%20Buster%20Keaton%20%281924%29%20HD%20%5B720p%5D.mp4",
+    "original_bytes": 354283591,
+    "format": "MPEG4",
+    "resolution": "960x720"
+   },
+   "modified": "none",
+   "subtitle": null
+  },
+  {
+   "slug": "steamboat-bill-jr",
+   "title": "Steamboat Bill, Jr.",
+   "year": 1928,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/steamboat-bill-jr.mp4",
+   "file": "steamboat-bill-jr.mp4",
+   "bytes": 847628725,
+   "sha256": "042505c6d89f1606d16b0291a7984a91dcd980281a87b6baf2439e2047931957",
+   "source": {
+    "item": "steamboat_bill_ipod",
+    "item_url": "https://archive.org/details/steamboat_bill_ipod",
+    "file": "steamboat_bill.mp4",
+    "file_url": "https://archive.org/download/steamboat_bill_ipod/steamboat_bill.mp4",
+    "original_bytes": 847628725,
+    "format": "MPEG4",
+    "resolution": "640x480"
+   },
+   "modified": "none",
+   "subtitle": null
+  },
+  {
+   "slug": "metropolis",
+   "title": "Metropolis",
+   "year": 1927,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/metropolis.mp4",
+   "file": "metropolis.mp4",
+   "bytes": 869093850,
+   "sha256": "cae6641d8ce69d29d08e60c5d4a817d78cf57d7e775e58149e2b4f1537ea3eaa",
+   "source": {
+    "item": "metropolis-1927_202511",
+    "item_url": "https://archive.org/details/metropolis-1927_202511",
+    "file": "Metropolis 1927.mp4",
+    "file_url": "https://archive.org/download/metropolis-1927_202511/Metropolis%201927.mp4",
+    "original_bytes": 869093850,
+    "format": "MPEG4",
+    "resolution": "704x528"
+   },
+   "modified": "none",
+   "subtitle": null
+  },
+  {
+   "slug": "battleship-potemkin",
+   "title": "Battleship Potemkin",
+   "year": 1925,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/battleship-potemkin.mp4",
+   "file": "battleship-potemkin.mp4",
+   "bytes": 455863821,
+   "sha256": "b49d579768644f213ad1fbc16b99977722ae0f90e2bd4946ee8fb54381ba494d",
+   "source": {
+    "item": "PhantasmagoriaTheater-BattleshipPotemkin1925396",
+    "item_url": "https://archive.org/details/PhantasmagoriaTheater-BattleshipPotemkin1925396",
+    "file": "PhantasmagoriaTheater-BattleshipPotemkin1925396.mp4",
+    "file_url": "https://archive.org/download/PhantasmagoriaTheater-BattleshipPotemkin1925396/PhantasmagoriaTheater-BattleshipPotemkin1925396.mp4",
+    "original_bytes": 455863821,
+    "format": "h.264",
+    "resolution": "640x480"
+   },
+   "modified": "none",
+   "subtitle": {
+    "hosted": "subs/battleship-potemkin.vtt",
+    "source_file": "PhantasmagoriaTheater-BattleshipPotemkin1925396.asr.srt",
+    "source_url": "https://archive.org/download/PhantasmagoriaTheater-BattleshipPotemkin1925396/PhantasmagoriaTheater-BattleshipPotemkin1925396.asr.srt"
+   }
+  },
+  {
+   "slug": "a-trip-to-the-moon",
+   "title": "A Trip to the Moon",
+   "year": 1902,
+   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/a-trip-to-the-moon.mp4",
+   "file": "a-trip-to-the-moon.mp4",
+   "bytes": 218115276,
+   "sha256": "94f16c7c101105f827220046a509c2b4f9fb2306c6d04d9e450d6c3b0a237af5",
+   "source": {
+    "item": "ATripToTheMoonGeorgeMelies",
+    "item_url": "https://archive.org/details/ATripToTheMoonGeorgeMelies",
+    "file": "A Trip to the Moon-George Méliès.mp4",
+    "file_url": "https://archive.org/download/ATripToTheMoonGeorgeMelies/A%20Trip%20to%20the%20Moon-George%20M%C3%A9li%C3%A8s.mp4",
+    "original_bytes": 218115276,
+    "format": "MPEG4",
+    "resolution": "1280x720"
+   },
+   "modified": "none",
+   "subtitle": null
+  }
+ ],
+ "youtube": [
+  {
+   "slug": "node-js-full-course",
+   "title": "Node JS Full Course 2026 | Complete Backend Development Course | 17 Hours",
+   "watch_url": "https://youtu.be/XdH3gpcwnoA",
+   "embed": "https://www.youtube-nocookie.com/embed/XdH3gpcwnoA?autoplay=1&rel=0",
+   "source": "YouTube, embedded (not hosted)"
+  }
+ ]
+}
