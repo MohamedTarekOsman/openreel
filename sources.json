@@ -458,24 +458,5 @@
    "embed": "https://www.youtube-nocookie.com/embed/XdH3gpcwnoA?autoplay=1&rel=0",
    "source": "YouTube, embedded (not hosted)"
   }
- ],
- "licensed_courses": [
-  {
-   "slug": "nodejs-web-crawler",
-   "title": "Build a Web Crawler in Node.js",
-   "author": "Boot.dev (published on the TV 404 PeerTube channel, account 'Dave')",
-   "hosted_url": "https://github.com/MohamedTarekOsman/openreel/releases/download/v1/nodejs-web-crawler.mp4",
-   "file": "nodejs-web-crawler.mp4",
-   "bytes": 269384229,
-   "source_url": "https://tv.404again.com/videos/watch/c2aa5da6-b13c-4c5c-a4aa-39101759a6f5",
-   "source_instance": "tv.404again.com (PeerTube)",
-   "download_url": "https://tv.404again.com/static/streaming-playlists/hls/c2aa5da6-b13c-4c5c-a4aa-39101759a6f5/ecb20737-148b-4564-ad00-aba04115354e-720-fragmented.mp4",
-   "licence": "CC BY (Creative Commons Attribution)",
-   "licence_declared_by": "uploader, on the PeerTube video page (licence id 1 = Attribution)",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Built by Boot.dev; original video 'How to Build a Web Crawler in JavaScript (Node.js)'. Distributed here unmodified under CC BY.",
-   "modified": "re-muxed with -c copy -movflags +faststart (the source was a fragmented MP4; streams unchanged, container rewritten so it plays and seeks like the films)",
-   "original_publish_date": "2023-01-23"
-  }
  ]
 }
