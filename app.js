@@ -100,7 +100,10 @@
     wrap.hidden = false;
     document.body.style.overflow = 'hidden';
     clearMedia();
-    pArchive.textContent = f.source === 'youtube' ? 'Open this video on YouTube' : 'Open this film on the Internet Archive';
+    var isIA = (f.archive || '').indexOf('archive.org') > -1;
+    pArchive.textContent = f.source === 'youtube' ? 'Open this video on YouTube'
+      : isIA ? 'Open this film on the Internet Archive'
+      : 'Open this video on its source page';
     if (f.subs) {
       var tr = document.createElement('track');
       tr.kind = 'subtitles'; tr.label = 'English'; tr.srclang = 'en'; tr.src = f.subs;
@@ -178,7 +181,8 @@
   video.addEventListener('canplay', function () { setStatus(''); });
   video.addEventListener('error', function () {
     if (!current) return;
-    setStatus('This film would not load here. It may be a slow connection, or the file may be down. <a href="' + current.archive + '" target="_blank" rel="noopener">Open it on the Internet Archive instead</a>.');
+    var where = (current.archive || '').indexOf('archive.org') > -1 ? 'the Internet Archive' : 'its source page';
+    setStatus('This video would not load here. It may be a slow connection, or the file may be down. <a href="' + current.archive + '" target="_blank" rel="noopener">Open it on ' + where + ' instead</a>.');
   });
 
   ccBtn.addEventListener('click', function () {
