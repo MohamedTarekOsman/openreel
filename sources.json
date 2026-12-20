@@ -457,6 +457,18 @@
    "watch_url": "https://youtu.be/XdH3gpcwnoA",
    "embed": "https://www.youtube-nocookie.com/embed/XdH3gpcwnoA?autoplay=1&rel=0",
    "source": "YouTube, embedded (not hosted)"
+  },
+  {
+   "slug": "nodejs-express-full-course",
+   "title": "Node.js and Express.js - Full Course",
+   "channel": "freeCodeCamp.org",
+   "teacher": "John Smilga",
+   "watch_url": "https://youtu.be/Oe421EPjeBE",
+   "embed": "https://www.youtube-nocookie.com/embed/Oe421EPjeBE?autoplay=1&rel=0",
+   "duration_seconds": 29808,
+   "published": "2021-04",
+   "embedding_verified": "YouTube oEmbed returned 200 with title and author freeCodeCamp.org on 2026-12-20, which means the video is embeddable",
+   "source": "YouTube, embedded (not hosted)"
   }
  ]
 }

@@ -51,6 +51,7 @@ The other 14 films have no subtitle file in their archive item. Several are sile
 Embedded from YouTube, not hosted here:
 
 - [Node JS Full Course 2026 | Complete Backend Development Course | 17 Hours](https://youtu.be/XdH3gpcwnoA)
+- [Node.js and Express.js - Full Course](https://youtu.be/Oe421EPjeBE) - freeCodeCamp.org, taught by John Smilga, 8h16m, April 2021. Embedding confirmed through YouTube's oEmbed endpoint (returns the title and the freeCodeCamp.org channel), so the video is embeddable. Nothing is downloaded or hosted: the player loads it from YouTube's nocookie embed.
 
 ## Removing a film
 

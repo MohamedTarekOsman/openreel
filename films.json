@@ -329,5 +329,19 @@
   "video": "https://www.youtube-nocookie.com/embed/XdH3gpcwnoA?autoplay=1&playsinline=1&rel=0",
   "source": "youtube",
   "archive": "https://youtu.be/XdH3gpcwnoA"
+ },
+ {
+  "slug": "nodejs-express-full-course",
+  "title": "Node.js and Express.js - Full Course",
+  "year": 2021,
+  "minutes": 497,
+  "genres": [
+   "Course"
+  ],
+  "blurb": "freeCodeCamp's full Node and Express course, taught by John Smilga: eight hours from the Node fundamentals through to a complete Express app, built from scratch.",
+  "still": "https://i.ytimg.com/vi/Oe421EPjeBE/hqdefault.jpg",
+  "video": "https://www.youtube-nocookie.com/embed/Oe421EPjeBE?autoplay=1&playsinline=1&rel=0",
+  "source": "youtube",
+  "archive": "https://youtu.be/Oe421EPjeBE"
  }
 ]
