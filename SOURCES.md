@@ -52,7 +52,7 @@ These are not public-domain films. They are third-party teaching material publis
 
 | Course | Hosted file | Size | Licence | Source | Attribution |
 |---|---|---|---|---|---|
-| Build a Web Crawler in Node.js | `nodejs-web-crawler.mp4` | 268 MB | CC BY (Attribution) | [TV 404 PeerTube](https://tv.404again.com/videos/watch/c2aa5da6-b13c-4c5c-a4aa-39101759a6f5) | Built by Boot.dev; originally published 2023-01-23. Downloaded as served (720p), no re-encode. |
+| Build a Web Crawler in Node.js | `nodejs-web-crawler.mp4` | 269 MB | CC BY (Attribution) | [TV 404 PeerTube](https://tv.404again.com/videos/watch/c2aa5da6-b13c-4c5c-a4aa-39101759a6f5) | Built by Boot.dev; originally published 2023-01-23. 720p, no re-encode; re-muxed to a standard MP4 because the source was a fragmented stream. |
 
 The licence is the uploader's own declaration on the video page. It is CC BY, so redistribution is allowed with credit; the credit above is the attribution the licence requires.
 
